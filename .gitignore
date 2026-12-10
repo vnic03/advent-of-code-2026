@@ -1,0 +1,7 @@
+# Advent of Code puzzle inputs
+input.txt
+
+# Compiled binaries
+main
+*.o
+*.out
