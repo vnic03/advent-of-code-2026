@@ -2,9 +2,8 @@
 
 My solutions to [Advent of Code 2026](https://adventofcode.com/2026).
 
-## Progress
+## Stars
 
-**2 / 24 stars collected**
 
 | Day | Part 1 | Part 2 | Language |
 |:---:|:---:|:---:|:---:|
