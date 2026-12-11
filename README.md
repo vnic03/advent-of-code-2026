@@ -9,7 +9,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026).
 | Day | Part 1 | Part 2 | Language |
 |:---:|:---:|:---:|:---:|
 | [01](Day01/) | ⭐ | ⭐ | C++ |
-| 02 | ⭐ | — | C++ |
+| 02 | ⭐ | ⭐ | C++ |
 | 03 | — | — | - |
 | 04 | — | — | - |
 | 05 | — | — | - |
