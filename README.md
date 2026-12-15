@@ -8,9 +8,9 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026).
 | Day | Part 1 | Part 2 | Language |
 |:---:|:---:|:---:|:---:|
 | [01](Day01/) | ⭐ | ⭐ | C++ |
-| 02 | ⭐ | ⭐ | C++ |
-| 03 | ⭐ | ⭐ | C++ |
-| 04 | ⭐ | ⭐ | Java |
+| [02](Day02/) | ⭐ | ⭐ | C++ |
+| [03](Day03/) | ⭐ | ⭐ | C++ |
+| [04](Day04/) | ⭐ | ⭐ | Java |
 | 05 | — | — | - |
 | 06 | — | — | - |
 | 07 | — | — | - |
